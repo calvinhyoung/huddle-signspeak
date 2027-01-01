@@ -2,20 +2,26 @@
 
 Use your Mac in ASL. You sign a request, AI does it on your screen, and an avatar signs the answer. Test build for the IRIS 5 Hackathon. It uses the Sign-Speak API for signing input and for the avatar.
 
-## Download
-
 **[Download the test build (159 MB)](https://github.com/calvinhyoung/huddle-signspeak/releases/latest/download/Huddle-SignSpeak-test-build.zip)**
+
+## What you need
+
+1. A Mac with Apple silicon (M1 or newer), macOS 14 or newer, and a camera
+2. A Sign-Speak API key that allows at least 3 realtime rooms at the same time
+3. Node.js 22 or newer: https://nodejs.org
+4. Claude Code, logged in with a Claude plan: https://claude.com/claude-code
+
+Huddle is free. It uses your own Sign-Speak key and your own Claude plan.  
 
 ## Install
 
 1. Unzip the file. Open the Terminal app.
 2. Type: bash
-Add a space. Drag install.sh from the folder into the Terminal window. Press Return.  
+   Add a space. Drag install.sh from the folder into the Terminal window. Press Return.
 3. Paste your Sign-Speak key when it asks.
 4. Allow Camera, Screen Recording and Accessibility when macOS asks. Then quit Huddle and open it again.
-The app is in your home folder: Applications, Huddle SignSpeak, dist.  
-If macOS asks for your password to use the key, choose Always Allow.  
-
+   The app is in your home folder: Applications, Huddle SignSpeak, dist.
+   If macOS asks for your password to use the key, choose Always Allow.
 
 ## Try it
 
@@ -26,8 +32,10 @@ If macOS asks for your password to use the key, choose Always Allow.
 5. Click Guide me and sign what you need help with.
 
 Huddle only reads your signing while you look at the camera.  
-Before it clicks or types something important, it asks you first.  
 
+**IMPORTANT: Huddle clicks and types on your Mac by itself. It does not ask first.**  
+To stop it, sign "Stop" or move the mouse.  
+For your test, close anything important, such as mail, banking or work files.  
 
 ## Privacy
 
@@ -35,11 +43,9 @@ Your hands and eyes are tracked on your Mac. Video goes to Sign-Speak only while
 With each request, a picture of your screen goes to Claude. Close anything private first.  
 Huddle saves no video of you.  
 
-
 ## Remove it
 
 Quit Huddle in its settings (bottom left). Move the folder "Huddle SignSpeak" from Applications in your home folder to the Trash.  
 In Keychain Access, delete the entry ai.gohuddle.signdive.  
-
 
 Contains Opensky by Saad Kamal and contributors (MIT license, see opensky/LICENSE).  

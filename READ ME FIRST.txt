@@ -33,7 +33,10 @@ TRY IT
 5. Click Guide me and sign what you need help with.
 
 Huddle only reads your signing while you look at the camera.
-Before it clicks or types something important, it asks you first.
+
+IMPORTANT: Huddle clicks and types on your Mac by itself. It does not ask first.
+To stop it, sign "Stop" or move the mouse.
+For your test, close anything important, such as mail, banking or work files.
 
 
 PRIVACY
