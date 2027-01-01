@@ -2,14 +2,14 @@
 
 Use your Mac in ASL. You sign a request, AI does it on your screen, and an avatar signs the answer. Test build for the IRIS 5 Hackathon. It uses the Sign-Speak API for signing input and for the avatar.
 
-**[Download the test build (159 MB)](https://github.com/calvinhyoung/huddle-signspeak/releases/download/v4/Huddle-SignSpeak-test-build.zip)**
+**[Download the test build (159 MB)](https://github.com/calvinhyoung/huddle-signspeak/releases/download/v5/Huddle-SignSpeak-test-build.zip)**
 
 ## What you need
 
 1. A Mac with Apple silicon (M1 or newer), macOS 14 or newer, and a camera
 2. A Sign-Speak API key that allows at least 3 realtime rooms at the same time
 3. Node.js 22 or newer: https://nodejs.org
-4. Claude Code, logged in with a Claude plan: https://claude.com/claude-code
+4. Claude Code 2.1.259 or newer, logged in with a Claude plan: https://claude.com/claude-code
 
 Huddle is free. It uses your own Sign-Speak key and your own Claude plan.  
 
