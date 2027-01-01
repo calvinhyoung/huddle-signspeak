@@ -2,7 +2,7 @@
 
 Use your Mac in ASL. You sign a request, AI does it on your screen, and an avatar signs the answer. Test build for the IRIS 5 Hackathon. It uses the Sign-Speak API for signing input and for the avatar.
 
-**[Download the test build (159 MB)](https://github.com/calvinhyoung/huddle-signspeak/releases/download/v2/Huddle-SignSpeak-test-build.zip)**
+**[Download the test build (159 MB)](https://github.com/calvinhyoung/huddle-signspeak/releases/download/v3/Huddle-SignSpeak-test-build.zip)**
 
 ## What you need
 
