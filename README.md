@@ -2,7 +2,7 @@
 
 Use your Mac in ASL. You sign a request, AI does it on your screen, and an avatar signs the answer. Test build for the IRIS 5 Hackathon. It uses the Sign-Speak API for signing input and for the avatar.
 
-**[Download the test build (159 MB)](https://github.com/calvinhyoung/huddle-signspeak/releases/download/v3/Huddle-SignSpeak-test-build.zip)**
+**[Download the test build (159 MB)](https://github.com/calvinhyoung/huddle-signspeak/releases/download/v4/Huddle-SignSpeak-test-build.zip)**
 
 ## What you need
 
@@ -15,13 +15,17 @@ Huddle is free. It uses your own Sign-Speak key and your own Claude plan.
 
 ## Install
 
-1. Unzip the file. Open the Terminal app.
-2. Type: bash
-   Add a space. Drag install.sh from the folder into the Terminal window. Press Return.
+1. Open the Terminal app.
+2. Paste this line and press Return. It downloads and installs Huddle:
+   ```
+   bash -c "$(curl -fsSL https://raw.githubusercontent.com/calvinhyoung/huddle-signspeak/main/install.sh)"
+   ```
 3. Paste your Sign-Speak key when it asks.
 4. Allow Camera, Screen Recording and Accessibility when macOS asks. Then quit Huddle and open it again.
    The app is in your home folder: Applications, Huddle SignSpeak, dist.
    If macOS asks for your password to use the key, choose Always Allow.
+
+No Terminal? Download the zip above, unzip it and double click "Install Huddle". macOS blocks it the first time. Click Done, then open System Settings, Privacy & Security, scroll down and click Open Anyway.
 
 ## Try it
 

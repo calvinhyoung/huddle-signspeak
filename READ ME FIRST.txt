@@ -15,9 +15,9 @@ Huddle is free. It uses your own Sign-Speak key and your own Claude plan.
 
 INSTALL
 
-1. Unzip the file. Open the Terminal app.
-2. Type: bash
-   Add a space. Drag install.sh from the folder into the Terminal window. Press Return.
+1. Unzip the file. Double click "Install Huddle".
+2. macOS blocks it the first time, because Apple has not checked this test build. Click Done.
+   Open System Settings, Privacy & Security. Scroll down and click Open Anyway.
 3. Paste your Sign-Speak key when it asks.
 4. Allow Camera, Screen Recording and Accessibility when macOS asks. Then quit Huddle and open it again.
    The app is in your home folder: Applications, Huddle SignSpeak, dist.
